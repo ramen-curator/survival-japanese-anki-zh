@@ -1,7 +1,11 @@
 # 生存日语（基于 Paul Nation词表）| Survival Japanese (Chinese Edition)
 
-本牌组旨在为日语初学者及赴日旅行者提供最核心、最基础的日常交流词汇。
-牌组内容基于新西兰惠灵顿维多利亚大学（Victoria University of Wellington）名誉教授 Paul Nation 整理的“生存日语（Survival Japanese）”词表制作，并将原始释义进行了中文本地化编译。
+本牌组旨在为日语初学者及赴日旅行者提供最核心、最基础的日常交流词汇。  
+牌组内容基于新西兰惠灵顿维多利亚大学（Victoria University of Wellington）名誉教授 Paul Nation 整理的“生存日语（Survival Japanese）”词表制作，并将原始释义进行了中文本地化编译。  
+
+为适应现代的实际需求，本牌组在 Paul Nation 原版词表的基础上会进行极小幅度的微调与优化。  
+例如：删除了原表中的疑似过时的“一份英文报纸（an English newspaper）”，并补充了几个现代环境下的基础生存词汇（如“Wi-Fi”、“转换插头”等）。  
+* 具体的版本更新与词汇增删记录，请参阅本仓库的 [Releases](https://github.com/ramen-curator/survival-japanese-anki-zh/releases) 页面。
 
 ## 获取与安装
 
@@ -34,22 +38,13 @@
 * 卡片正面：中文语境提示 + 英文参考。例如：“我懂 / 我明白”（I understand）怎么说？
 * 卡片背面：日文表达 + 假名注音。例如：分(わ)かります
 
-## 更新日志
-
-* **v2026.07.21**
-  * 移除：删除了原表中的“一份英文报纸（an English newspaper）”，因怀疑该词已过时。
-  * 新增：补充了三个我认为的现代环境下的基础生存词汇
-    * “转换插头” (Adapter)：変換(へんかん)プラグ
-    * “充电器” (Charger)：充(じゅう)電(でん)器(き)
-    * “Wifi”：ワイファイ
-
 ## 勘误与反馈
 
 如果在学习过程中发现任何错别字、假名标注错误或翻译不准确的地方，欢迎通过 GitHub 提交 [Issues](#) 或发起 Pull Request 进行修正。
 
 ## 版权与许可声明 (License & Attribution)
 
-本牌组中的底层词汇数据及理论框架来源于 Paul Nation 教授提供的公开资源。根据原网站的授权说明，本牌组采用 **知识共享署名-相同方式共享 4.0 国际许可协议（CC BY-SA 4.0）** 进行分发。
+本牌组中的底层词汇数据及理论框架来源于 Paul Nation 教授提供的公开资源。根据原网站的授权说明，本牌组采用 **知识共享署名-相同方式共享 4.0 国际许可协议（CC BY-SA 4.0）** 进行分发。牌组内新增的参考图片均来源于 Wiki 平台，遵循 CC 兼容协议或属于公有领域。
 
 * **Original Resources**: [Paul Nation's resources](https://www.wgtn.ac.nz/lals/resources/paul-nations-resources)
 * **Disclaimer**: This Anki deck is a derived bilingual (Chinese-English) version based on Paul Nation's "Survival Japanese" list. It is freely shared for educational purposes under the Creative Commons Attribution-ShareAlike 4.0 license.
