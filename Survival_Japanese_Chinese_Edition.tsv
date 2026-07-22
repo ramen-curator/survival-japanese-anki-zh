@@ -1,299 +1,151 @@
 #separator:tab
 #html:true
-"“晚上好”（Good evening）怎么说？
-"	こんばんは
-"别人对你说“晚上好”（Good evening）怎么回答？
-"	こんばんは<br>意思：晚上好（Good evening）
-"别人对你说“下午好”（Good afternoon）怎么回答？
-"	こんにちは<br>意思：下午好（Good afternoon）
-"“下午好”（Good afternoon）怎么说？
-"	こんにちは
-"“早上好”（Good morning）怎么说？
-"	おはようございます
-"别人对你说“早上好”（Good morning）怎么回答？
-"	おはようございます<br>意思：早上好（Good morning）
-"“再见”（Goodbye）怎么说？
-"	さようなら
-"“你好吗？”（How are you?）怎么说？<br>就是一般回答“Fine, thank you.”的那个提问。
-"	お<ruby>元<rt>げん</rt>気<rt>き</rt></ruby>ですか
-"“你好”（Hello）怎么说？
-"	こんにちは
-"别人对你说“你好”（Hello）怎么回答？
-"	こんにちは
-"“抱歉 / 对不起”（表示 sorry 的 Excuse me）怎么说？
-"	すみません
-"“请”（Please）怎么说？
-"	お<ruby>願<rt>ねが</rt></ruby>いします
-"“拜托了”（Please）怎么说？
-"	お<ruby>願<rt>ねが</rt></ruby>いします
-"“谢谢”（Thank you）怎么说？
-"	ありがとうございます
-"“我能拍张你的照片吗？”（Can I take your photo?）怎么说？
-"	あなたの<ruby>写<rt>しゃ</rt>真<rt>しん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>らせていただけますか
-"“好吃 / 美味”（Delicious）怎么说？
-"	おいしいです
-"“没关系”（It doesn't matter）怎么说？
-"	<ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt>です</ruby>
-"“是的”（Yes）怎么说？
-"	はい
-"“请问有...吗？”（Do you have ...?）怎么说？
-"	…はありますか
-"“我想要...”（I want ...）怎么说？
-"	…が<ruby>欲<rt>ほ</rt></ruby>しいのですが
-"“没有”（There isn't any）怎么说？
-"	ありません
-"“这个，那个（指着商品时）”（This (one), That (one) [pointing at goods]）怎么说？
-"	これ、あれ
-"“不 / 不是”（No）怎么说？
-"	いいえ
-"“一个”（One）怎么说？
-"	<ruby>一<rt>ひと</rt>つ</ruby>
-"“便宜一点的”（A cheaper one）怎么说？
-"	<ruby>安<rt>やす</rt>い</ruby><ruby>方<rt>ほう</rt></ruby>
-"“多少钱？”（How much does it cost?）怎么说？
-"	いくらですか
-"“四个”（Four）怎么说？
-"	<ruby>四<rt>よっ</rt>つ</ruby>
-"“三个”（Three）怎么说？
-"	<ruby>三<rt>みっ</rt>つ</ruby>
-"“两个”（Two）怎么说？
-"	<ruby>二<rt>ふた</rt>つ</ruby>
-"“七个”（Seven）怎么说？
-"	<ruby>七<rt>なな</rt>つ</ruby>
-"“六个”（Six）怎么说？
-"	<ruby>六<rt>むっ</rt>つ</ruby>
-"“五个”（Five）怎么说？
-"	<ruby>五<rt>いつ</rt>つ</ruby>
-"“十个”（Ten）怎么说？
-"	"1. <ruby>十<rt>じゅう</rt></ruby><br>
+“晚上好”（Good evening）怎么说？	こんばんは
+别人对你说“晚上好”（Good evening）怎么回答？	こんばんは<br>意思：晚上好（Good evening）
+别人对你说“下午好”（Good afternoon）怎么回答？	こんにちは<br>意思：下午好（Good afternoon）
+“下午好”（Good afternoon）怎么说？	こんにちは
+“早上好”（Good morning）怎么说？	おはようございます
+别人对你说“早上好”（Good morning）怎么回答？	おはようございます<br>意思：早上好（Good morning）
+“再见”（Goodbye）怎么说？	さようなら
+“你好吗？”（How are you?）怎么说？<br>就是一般回答“Fine, thank you.”的那个提问。	お<ruby>元<rt>げん</rt>気<rt>き</rt></ruby>ですか
+“你好”（Hello）怎么说？	こんにちは
+别人对你说“你好”（Hello）怎么回答？	こんにちは
+“抱歉 / 对不起”（表示 sorry 的 Excuse me）怎么说？	すみません
+“请”（Please）怎么说？	お<ruby>願<rt>ねが</rt></ruby>いします
+“拜托了”（Please）怎么说？	お<ruby>願<rt>ねが</rt></ruby>いします
+“谢谢”（Thank you）怎么说？	ありがとうございます
+“我能拍张你的照片吗？”（Can I take your photo?）怎么说？	あなたの<ruby>写<rt>しゃ</rt>真<rt>しん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>らせていただけますか
+“好吃 / 美味”（Delicious）怎么说？	おいしいです
+“没关系”（It doesn't matter）怎么说？	<ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt>です</ruby>
+“是的”（Yes）怎么说？	はい
+“请问有...吗？”（Do you have ...?）怎么说？	…はありますか
+“我想要...”（I want ...）怎么说？	…が<ruby>欲<rt>ほ</rt></ruby>しいのですが
+“没有”（There isn't any）怎么说？	ありません
+“这个，那个（指着商品时）”（This (one), That (one) [pointing at goods]）怎么说？	これ、あれ
+“不 / 不是”（No）怎么说？	いいえ
+“一个”（One）怎么说？	<ruby>一<rt>ひと</rt>つ</ruby>
+“便宜一点的”（A cheaper one）怎么说？	<ruby>安<rt>やす</rt>い</ruby><ruby>方<rt>ほう</rt></ruby>
+“多少钱？”（How much does it cost?）怎么说？	いくらですか
+“四个”（Four）怎么说？	<ruby>四<rt>よっ</rt>つ</ruby>
+“三个”（Three）怎么说？	<ruby>三<rt>みっ</rt>つ</ruby>
+“两个”（Two）怎么说？	<ruby>二<rt>ふた</rt>つ</ruby>
+“七个”（Seven）怎么说？	<ruby>七<rt>なな</rt>つ</ruby>
+“六个”（Six）怎么说？	<ruby>六<rt>むっ</rt>つ</ruby>
+“五个”（Five）怎么说？	<ruby>五<rt>いつ</rt>つ</ruby>
+“十个”（Ten）怎么说？	"1. <ruby>十<rt>じゅう</rt></ruby><br>
 2. <ruby>十<rt>とお</rt></ruby>"
-"“九个”（Nine）怎么说？
-"	<ruby>九<rt>ここの</rt>つ</ruby>
-"“八个”（Eight）怎么说？
-"	<ruby>八<rt>やっ</rt>つ</ruby>
-"“十三”（Thirteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>三<rt>さん</rt></ruby>
-"“十二”（Twelve）怎么说？
-"	<ruby>十<rt>じゅう</rt>二<rt>に</rt></ruby>
-"“十一”（Eleven）怎么说？
-"	<ruby>十<rt>じゅう</rt>一<rt>いち</rt></ruby>
-"“十六”（Sixteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>六<rt>ろく</rt></ruby>
-"“十五”（Fifteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>五<rt>ご</rt></ruby>
-"“十四”（Fourteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>四<rt>し</rt></ruby>
-"“十九”（Nineteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>九<rt>く</rt></ruby>
-"“十八”（Eighteen）怎么说？
-"	<ruby>十<rt>じゅう</rt>八<rt>はち</rt></ruby>
-"“十七”（Seventeen）怎么说？
-"	<ruby>十<rt>じゅう</rt>七<rt>しち</rt></ruby>
-"“四十”（Forty）怎么说？
-"	<ruby>四<rt>よん</rt>十<rt>じゅう</rt></ruby>
-"“三十”（Thirty）怎么说？
-"	<ruby>三<rt>さん</rt>十<rt>じゅう</rt></ruby>
-"“二十”（Twenty）怎么说？
-"	<ruby>二<rt>に</rt>十<rt>じゅう</rt></ruby>
-"“七十”（Seventy）怎么说？
-"	<ruby>七<rt>なな</rt>十<rt>じゅう</rt></ruby>
-"“六十”（Sixty）怎么说？
-"	<ruby>六<rt>ろく</rt>十<rt>じゅう</rt></ruby>
-"“五十”（Fifty）怎么说？
-"	<ruby>五<rt>ご</rt>十<rt>じゅう</rt></ruby>
-"“一百”（One hundred）怎么说？
-"	<ruby>百<rt>ひゃく</rt></ruby>
-"“九十”（Ninety）怎么说？
-"	<ruby>九<rt>きゅう</rt>十<rt>じゅう</rt></ruby>
-"“八十”（Eighty）怎么说？
-"	<ruby>八<rt>はち</rt>十<rt>じゅう</rt></ruby>
-"“一千”（One thousand）怎么说？
-"	<ruby>千<rt>せん</rt></ruby>
-"“五百”（Five hundred）怎么说？
-"	<ruby>五<rt>ご</rt>百<rt>ひゃく</rt></ruby>
-"“二百”（Two hundred）怎么说？
-"	<ruby>二<rt>に</rt>百<rt>ひゃく</rt></ruby>
-"货币单位的 “日元” 怎么说？<br>换句话说，也就是 “xx日元” 的这个 “日元” 怎么说
-"	<ruby>円<rt>えん</rt></ruby>
-"“两千”（Two thousand）怎么说？
-"	<ruby>二<rt>に</rt>千<rt>せん</rt></ruby>
-"“全部”（all of it）怎么说？
-"	<ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby>
-"“一半”（half）怎么说？
-"	<ruby>半<rt>はん</rt>分<rt>ぶん</rt></ruby>
-"重量单位的 “千克” 怎么说？
-"	キログラム
-"重量单位的 “克” 怎么说？
-"	グラム
-"尺寸单位的 “厘米” 怎么说？
-"	センチメートル
-"尺寸单位的 “米” 怎么说？
-"	メートル
-"尺寸单位的 “千米” 怎么说？
-"	キロ<br><br>例如：駅まであと3<b>キロ</b>です。(离车站还有3<b>千米</b>。)
-"重量单位的 “千克” 怎么说？
-"	キロ<br><br>例如：豚肉を1<b>キロ</b>ください。(请给我1<b>千克</b>猪肉。)
-"重量单位的 “公斤” 怎么说？
-"	キロ<br><br>例如：体重が2<b>キロ</b>減りました。(体重减轻了2<b>公斤</b>。)
-"尺寸单位的 “公里” 怎么说？
-"	キロ<br><br>例如：時速60<b>キロ</b>。(时速60<b>公里</b>。)
-"用于引起注意的 “打扰一下”（表示 to get attention 的 Excuse me）怎么说？
-"	すみません
-"“少（一）个”（(one) less）怎么说？
-"	<ruby>一<rt>ひと</rt>つ</ruby><ruby>少<rt>すく</rt>なく</ruby>
-"“再来（一）个 / 多（一）个”（(one) more）怎么说？
-"	もう<ruby>一<rt>ひと</rt>つ</ruby>
-"“Wi-Fi / 无线网” 怎么说？ //&nbsp;我加的，作者没写
-"	ワイファイ
-"“充电器”(Charger)&nbsp;怎么说？//&nbsp;我加的，作者没写
-"	<ruby>充<rt>じゅう</rt>電<rt>でん</rt>器<rt>き</rt></ruby>
-"“转换插头”&nbsp;(Adapter)&nbsp;怎么说？//&nbsp;我加的，作者没写
-"	<ruby>変<rt>へん</rt>換<rt>かん</rt></ruby>プラグ<br><br>P.S. <br>1.<br>中国的<b>两孔插头</b>（如绝大部分手机充电头）与日本的插座物理规格一致，可以直接插入使用，不需要转换插头。<br>但如果您携带了<b>三孔插头</b>的设备（如大部分笔记本电脑的电源线），则<b>完全无法</b>插入日本的插座，此时必须使用转换插头。<br>注：大部分现代电子设备的充电器支持 100V-240V 宽幅电压，因此只需转换物理插孔形状，不需要额外购买变压器。<br>2.<br>非常普遍。在日本的电器量贩店（如 Bic Camera、Yodobashi）、大型杂货店（如唐吉诃德）以及部分百元店（如 Daiso）都能买到。<br>作为临时应急方案，日本绝大多数酒店前台都备有转换插头，供外国旅客免费借用。
-"“能便宜点吗？”（Can you lower the price?）怎么说？
-"	<ruby>安<rt>やす</rt>くできますか</ruby>
-"“太贵了”（Too expensive）怎么说？
-"	<ruby>高<rt>たか</rt>すぎます</ruby>
-"性别属性的“男 / 男性”（Gents）怎么说？
-"	<ruby>男<rt>だん</rt>性<rt>せい</rt></ruby>
-"“地图”（A map）怎么说？
-"	<ruby>地<rt>ち</rt>図<rt>ず</rt></ruby>
-"“出口”（Exit/out）怎么说？
-"	<ruby>出<rt>で</rt>口<rt>ぐち</rt></ruby>
-"“入口”（Entrance/In）怎么说？
-"	<ruby>入<rt>いり</rt>口<rt>ぐち</rt></ruby>
-"性别属性的“女 / 女性”（Ladies）怎么说？
-"	<ruby>女<rt>じょ</rt>性<rt>せい</rt></ruby>
-"“…在哪里？”（Where is ...?）怎么说？
-"	…はどこですか
-"“我想请问一下… / 打扰一下”（Can you help me?）怎么说？
-"	ちょっと<ruby>伺<rt>うかが</rt></ruby>いますが
-"“打烊 / 关店”（Closed）怎么说？
-"	<ruby>閉<rt>へい</rt>店<rt>てん</rt></ruby>
-"“厕所”（Toilet）怎么说？
-"	トイレ
-"“…街在哪里？”（Where is ... street?）怎么说？
-"	…<ruby>通<rt>どお</rt></ruby>りはどこですか
-"“这是什么地方？”（What place is this?）怎么说？
-"	ここはどこですか
-"“这是哪条街？”（What place is this? (street)）怎么说？
-"	ここは<ruby>何<rt>なん</rt></ruby>という<ruby>通<rt>どお</rt></ruby>りですか
-"“这是哪个镇/城市？”（What place is this? (town)）怎么说？
-"	ここは<ruby>何<rt>なん</rt></ruby>という<ruby>町<rt>まち</rt></ruby>ですか
-"“餐厅”（Restaurant）怎么说？
-"	レストラン
-"“百货商店”（Department store）怎么说？<br><img src=""Interior_of_a_typical_Macy's_department_store.jpg"">
-"	デパート
-"“银行”（Bank）怎么说？
-"	<ruby>銀<rt>ぎん</rt>行<rt>こう</rt></ruby>
-"“地铁”（Underground）怎么说？
-"	<ruby>地<rt>ち</rt>下<rt>か</rt>鉄<rt>てつ</rt></ruby>
-"“火车站 / 车站”（Train station）怎么说？
-"	<ruby>駅<rt>えき</rt></ruby>
-"“机场”（Airport）怎么说？
-"	<ruby>空<rt>くう</rt>港<rt>こう</rt></ruby>
-"“医生”（Doctor）怎么说？
-"	<ruby>医<rt>い</rt>者<rt>しゃ</rt></ruby>
-"“医院”（Hospital）怎么说？
-"	<ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby>
-"“公交车站”（Bus station）怎么说？
-"	バス<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>
-"“电话”（Telephone）怎么说？
-"	<ruby>電<rt>でん</rt>話<rt>わ</rt></ruby>
-"“邮票”（Stamps）怎么说？
-"	<ruby>切手<rt>きって</rt></ruby>
-"“邮局”（Post-office）怎么说？
-"	"<ruby>郵<rt>ゆう</rt>便<rt>びん</rt>局<rt>きょく</rt></ruby><br><img src=""Fuso_Post_Office.JPG"">"
-"“警察局”（Police）怎么说？
-"	<ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby>
-"“（到…）需要多长时间？”（How long (to get to ...)?）怎么说？
-"	…までどのぐらいかかりますか
-"“有多远？”（How far? / Is it near?）怎么说？
-"	どのぐらい<ruby>遠<rt>とお</rt></ruby>いですか
-"“市场”（Market）怎么说？
-"	<ruby>市<rt>いち</rt>場<rt>ば</rt></ruby>
-"“一直走 / 直行”（Straight ahead）怎么说？
-"	まっすぐ
-"“右”（Right）怎么说？
-"	<ruby>右<rt>みぎ</rt></ruby>
-"“左”（Left）怎么说？
-"	<ruby>左<rt>ひだり</rt></ruby>
-"“请等一下”（Wait）怎么说？
-"	<ruby>待<rt>ま</rt></ruby>ってください
-"“请在这里停”（Stop here）怎么说？
-"	ここで<ruby>止<rt>と</rt></ruby>まってください
-"“慢一点”（Slow down）怎么说？
-"	ゆっくり
-"“一点点”（A little）怎么说？
-"	<ruby>少<rt>す</rt></ruby>こし
-"“…在哪里？”（Where is ...）怎么说？
-"	…はどこですか
-"“什么时候？”（When）怎么说？
-"	いつ
-"娱乐活动、入场券，以及长途/航空交通之类的“票”（Ticket）怎么说？<br>比如说电影、演唱会、游乐园、美术馆、飞机之类的场景。<br><img src=""Ana_Airticket01.jpg"">
-"	チケット
-"公共交通工具之类的“票”（Ticket）怎么说？<br>比如说火车、地铁、公交之类的场景。<br><img src=""paste-1d1c24735ce613d4abf292dbb7c446d6af752672.jpg"">
-"	<ruby>切符<rt>きっぷ</rt></ruby>
-"“几点出发？”（Leave at what time?）怎么说？
-"	<ruby>何<rt>なん</rt>時<rt>じ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ますか
-"“在…点”（at ... o'clock）怎么说？
-"	…<ruby>時<rt>じ</rt></ruby>に
-"“酒店”（Hotel）怎么说？
-"	ホテル
-"“请结账”（Bill, please）怎么说？
-"	<ruby>会<rt>かい</rt>計<rt>けい</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします
-"“明天”（tomorrow）怎么说？
-"	<ruby>明日<rt>あした</rt></ruby>
-"“今天”（today）怎么说？
-"	<ruby>今日<rt>きょう</rt></ruby>
-"“我是（名字）”（I am (name)）怎么说？
-"	<ruby>私<rt>わたし</rt></ruby>は…です
-"“天妇罗” 怎么说？<br><img src=""Tempura_01.jpg"">
-"	<ruby>天<rt>てん</rt></ruby>ぷら
-"“烤鸡肉串” 怎么说？<br><img src=""Typical_yakitori_001.jpg"">
-"	<ruby>焼<rt>や</rt>き</ruby><ruby>鳥<rt>とり</rt></ruby>
-"“啤酒”（Beer）怎么说？
-"	ビール
-"“日本酒 / 清酒”（Sake）怎么说？
-"	<ruby>酒<rt>さけ</rt></ruby>
-"“你是做什么工作的？”（What do you do?）怎么说？
-"	ご<ruby>職<rt>しょく</rt>業<rt>ぎょう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか
-"“我是（新西兰）人”（I am (a New Zealander)）怎么说？
-"	（ニュージーランド）<ruby>人<rt>じん</rt></ruby>です
-"“我来自（新西兰）”（I come from (New Zealand)）怎么说？
-"	（ニュージーランド）から<ruby>来<rt>き</rt></ruby>ました
-"“你来自哪里？”（Where do you come from?）怎么说？
-"	どちらからですか
-"“你会说（日语）！”（You speak (Japanese)!）怎么说？
-"	<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せますね
-"“我是一名（老师）”（I am a (teacher)）怎么说？
-"	<ruby>教<rt>きょう</rt>師<rt>し</rt></ruby>です
-"“我是游客”（(I am a) tourist）怎么说？
-"	<ruby>旅<rt>りょ</rt>行<rt>こう</rt>者<rt>しゃ</rt></ruby>です
-"“岁（用于表达年龄）”（Years [for telling age]）怎么说？
-"	…<ruby>歳<rt>さい</rt></ruby>です
-"“你多大了？”（How old are you?）怎么说？
-"	おいくつですか
-"“你叫什么名字？”（What is your name?）怎么说？
-"	お<ruby>名<rt>な</rt>前<rt>まえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか
-"“我来这里…个月了”（I have been here ... months）怎么说？
-"	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>ヶ<rt>か</rt>月<rt>げつ</rt></ruby>になります<br><br>P.S.&nbsp;这个小写的“ヶ”确实读“か”。在这个特定的量词语境下，它不是片假名，而是汉字计数单位“箇”或“个”的简写符号。
-"“我来这里…周了”（I have been here ... weeks）怎么说？
-"	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>週<rt>しゅう</rt>間<rt>かん</rt></ruby>になります
-"“我来这里…天了”（I have been here ... days）怎么说？
-"	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>日<rt>にち</rt></ruby>になります
-"“我懂 / 我明白”（I understand）怎么说？
-"	<ruby>分<rt>わ</rt></ruby>かります
-"“我不懂 / 我不明白”（I don't understand）怎么说？
-"	<ruby>分<rt>わ</rt></ruby>かりません
-"“你明白吗？”（Do you understand?）怎么说？
-"	<ruby>分<rt>わ</rt></ruby>かりますか
-"“我不舒服 / 生病了”（I am sick）怎么说？
-"	<ruby>具<rt>ぐ</rt>合<rt>あい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いですが
-"“我只会说一点（日语）”（I speak only a little (Japanese)）怎么说？
-"	<ruby>少<rt>すこ</rt></ruby>しだけ<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せます
-"“能请你说慢一点吗？”（Please speak slowly）怎么说？
-"	ゆっくり<ruby>話<rt>はな</rt></ruby>してくださいますか
-"“能请你再说一遍吗？”（Repeat）怎么说？
-"	もう<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby><ruby>言<rt>い</rt></ruby>ってくださいますか
-"“这个用（日语）怎么说？”（What do you call this in (Japanese)?）怎么说？
-"	<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>でこれは<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか
+“九个”（Nine）怎么说？	<ruby>九<rt>ここの</rt>つ</ruby>
+“八个”（Eight）怎么说？	<ruby>八<rt>やっ</rt>つ</ruby>
+“十三”（Thirteen）怎么说？	<ruby>十<rt>じゅう</rt>三<rt>さん</rt></ruby>
+“十二”（Twelve）怎么说？	<ruby>十<rt>じゅう</rt>二<rt>に</rt></ruby>
+“十一”（Eleven）怎么说？	<ruby>十<rt>じゅう</rt>一<rt>いち</rt></ruby>
+“十六”（Sixteen）怎么说？	<ruby>十<rt>じゅう</rt>六<rt>ろく</rt></ruby>
+“十五”（Fifteen）怎么说？	<ruby>十<rt>じゅう</rt>五<rt>ご</rt></ruby>
+“十四”（Fourteen）怎么说？	<ruby>十<rt>じゅう</rt>四<rt>し</rt></ruby>
+“十九”（Nineteen）怎么说？	<ruby>十<rt>じゅう</rt>九<rt>く</rt></ruby>
+“十八”（Eighteen）怎么说？	<ruby>十<rt>じゅう</rt>八<rt>はち</rt></ruby>
+“十七”（Seventeen）怎么说？	<ruby>十<rt>じゅう</rt>七<rt>しち</rt></ruby>
+“四十”（Forty）怎么说？	<ruby>四<rt>よん</rt>十<rt>じゅう</rt></ruby>
+“三十”（Thirty）怎么说？	<ruby>三<rt>さん</rt>十<rt>じゅう</rt></ruby>
+“二十”（Twenty）怎么说？	<ruby>二<rt>に</rt>十<rt>じゅう</rt></ruby>
+“七十”（Seventy）怎么说？	<ruby>七<rt>なな</rt>十<rt>じゅう</rt></ruby>
+“六十”（Sixty）怎么说？	<ruby>六<rt>ろく</rt>十<rt>じゅう</rt></ruby>
+“五十”（Fifty）怎么说？	<ruby>五<rt>ご</rt>十<rt>じゅう</rt></ruby>
+“一百”（One hundred）怎么说？	<ruby>百<rt>ひゃく</rt></ruby>
+“九十”（Ninety）怎么说？	<ruby>九<rt>きゅう</rt>十<rt>じゅう</rt></ruby>
+“八十”（Eighty）怎么说？	<ruby>八<rt>はち</rt>十<rt>じゅう</rt></ruby>
+“一千”（One thousand）怎么说？	<ruby>千<rt>せん</rt></ruby>
+“五百”（Five hundred）怎么说？	<ruby>五<rt>ご</rt>百<rt>ひゃく</rt></ruby>
+“二百”（Two hundred）怎么说？	<ruby>二<rt>に</rt>百<rt>ひゃく</rt></ruby>
+货币单位的 “日元” 怎么说？<br>换句话说，也就是 “xx日元” 的这个 “日元” 怎么说	<ruby>円<rt>えん</rt></ruby>
+“两千”（Two thousand）怎么说？	<ruby>二<rt>に</rt>千<rt>せん</rt></ruby>
+“全部”（all of it）怎么说？	<ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby>
+“一半”（half）怎么说？	<ruby>半<rt>はん</rt>分<rt>ぶん</rt></ruby>
+重量单位的 “千克” 怎么说？	キログラム
+重量单位的 “克” 怎么说？	グラム
+尺寸单位的 “厘米” 怎么说？	センチメートル
+尺寸单位的 “米” 怎么说？	メートル
+尺寸单位的 “千米” 怎么说？	キロ<br><br>例如：駅まであと3<b>キロ</b>です。(离车站还有3<b>千米</b>。)
+重量单位的 “千克” 怎么说？	キロ<br><br>例如：豚肉を1<b>キロ</b>ください。(请给我1<b>千克</b>猪肉。)
+重量单位的 “公斤” 怎么说？	キロ<br><br>例如：体重が2<b>キロ</b>減りました。(体重减轻了2<b>公斤</b>。)
+尺寸单位的 “公里” 怎么说？	キロ<br><br>例如：時速60<b>キロ</b>。(时速60<b>公里</b>。)
+用于引起注意的 “打扰一下”（表示 to get attention 的 Excuse me）怎么说？	すみません
+“少（一）个”（(one) less）怎么说？	<ruby>一<rt>ひと</rt>つ</ruby><ruby>少<rt>すく</rt>なく</ruby>
+“再来（一）个 / 多（一）个”（(one) more）怎么说？	もう<ruby>一<rt>ひと</rt>つ</ruby>
+“Wi-Fi / 无线网” 怎么说？ //&nbsp;我加的，作者没写	ワイファイ
+“充电器”(Charger)&nbsp;怎么说？//&nbsp;我加的，作者没写	<ruby>充<rt>じゅう</rt>電<rt>でん</rt>器<rt>き</rt></ruby>
+“转换插头”&nbsp;(Adapter)&nbsp;怎么说？//&nbsp;我加的，作者没写	<ruby>変<rt>へん</rt>換<rt>かん</rt></ruby>プラグ<br><br>P.S. <br>1.<br>中国的<b>两孔插头</b>（如绝大部分手机充电头）与日本的插座物理规格一致，可以直接插入使用，不需要转换插头。<br>但如果您携带了<b>三孔插头</b>的设备（如大部分笔记本电脑的电源线），则<b>完全无法</b>插入日本的插座，此时必须使用转换插头。<br>注：大部分现代电子设备的充电器支持 100V-240V 宽幅电压，因此只需转换物理插孔形状，不需要额外购买变压器。<br>2.<br>非常普遍。在日本的电器量贩店（如 Bic Camera、Yodobashi）、大型杂货店（如唐吉诃德）以及部分百元店（如 Daiso）都能买到。<br>作为临时应急方案，日本绝大多数酒店前台都备有转换插头，供外国旅客免费借用。
+“能便宜点吗？”（Can you lower the price?）怎么说？	<ruby>安<rt>やす</rt>くできますか</ruby>
+“太贵了”（Too expensive）怎么说？	<ruby>高<rt>たか</rt>すぎます</ruby>
+性别属性的“男 / 男性”（Gents）怎么说？	<ruby>男<rt>だん</rt>性<rt>せい</rt></ruby>
+“地图”（A map）怎么说？	<ruby>地<rt>ち</rt>図<rt>ず</rt></ruby>
+“出口”（Exit/out）怎么说？	<ruby>出<rt>で</rt>口<rt>ぐち</rt></ruby>
+“入口”（Entrance/In）怎么说？	<ruby>入<rt>いり</rt>口<rt>ぐち</rt></ruby>
+性别属性的“女 / 女性”（Ladies）怎么说？	<ruby>女<rt>じょ</rt>性<rt>せい</rt></ruby>
+“…在哪里？”（Where is ...?）怎么说？	…はどこですか
+“我想请问一下… / 打扰一下”（Can you help me?）怎么说？	ちょっと<ruby>伺<rt>うかが</rt></ruby>いますが
+“打烊 / 关店”（Closed）怎么说？	<ruby>閉<rt>へい</rt>店<rt>てん</rt></ruby>
+“厕所”（Toilet）怎么说？	トイレ
+“…街在哪里？”（Where is ... street?）怎么说？	…<ruby>通<rt>どお</rt></ruby>りはどこですか
+“这是什么地方？”（What place is this?）怎么说？	ここはどこですか
+“这是哪条街？”（What place is this? (street)）怎么说？	ここは<ruby>何<rt>なん</rt></ruby>という<ruby>通<rt>どお</rt></ruby>りですか
+“这是哪个镇/城市？”（What place is this? (town)）怎么说？	ここは<ruby>何<rt>なん</rt></ruby>という<ruby>町<rt>まち</rt></ruby>ですか
+“餐厅”（Restaurant）怎么说？	レストラン
+"“百货商店”（Department store）怎么说？<br><img src=""Interior_of_a_typical_Macy's_department_store.jpg"">"	デパート
+“银行”（Bank）怎么说？	<ruby>銀<rt>ぎん</rt>行<rt>こう</rt></ruby>
+“地铁”（Underground）怎么说？	<ruby>地<rt>ち</rt>下<rt>か</rt>鉄<rt>てつ</rt></ruby>
+“火车站 / 车站”（Train station）怎么说？	<ruby>駅<rt>えき</rt></ruby>
+“机场”（Airport）怎么说？	<ruby>空<rt>くう</rt>港<rt>こう</rt></ruby>
+“医生”（Doctor）怎么说？	<ruby>医<rt>い</rt>者<rt>しゃ</rt></ruby>
+“医院”（Hospital）怎么说？	<ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby>
+“公交车站”（Bus station）怎么说？	バス<ruby>乗<rt>の</rt></ruby>り<ruby>場<rt>ば</rt></ruby>
+“电话”（Telephone）怎么说？	<ruby>電<rt>でん</rt>話<rt>わ</rt></ruby>
+“邮票”（Stamps）怎么说？	<ruby>切手<rt>きって</rt></ruby>
+“邮局”（Post-office）怎么说？	"<ruby>郵<rt>ゆう</rt>便<rt>びん</rt>局<rt>きょく</rt></ruby><br><img src=""Fuso_Post_Office.JPG"">"
+“警察局”（Police）怎么说？	<ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby>
+“（到…）需要多长时间？”（How long (to get to ...)?）怎么说？	…までどのぐらいかかりますか
+“有多远？”（How far? / Is it near?）怎么说？	どのぐらい<ruby>遠<rt>とお</rt></ruby>いですか
+“市场”（Market）怎么说？	<ruby>市<rt>いち</rt>場<rt>ば</rt></ruby>
+“一直走 / 直行”（Straight ahead）怎么说？	まっすぐ
+“右”（Right）怎么说？	<ruby>右<rt>みぎ</rt></ruby>
+“左”（Left）怎么说？	<ruby>左<rt>ひだり</rt></ruby>
+“请等一下”（Wait）怎么说？	<ruby>待<rt>ま</rt></ruby>ってください
+“请在这里停”（Stop here）怎么说？	ここで<ruby>止<rt>と</rt></ruby>まってください
+“慢一点”（Slow down）怎么说？	ゆっくり
+“一点点”（A little）怎么说？	<ruby>少<rt>す</rt></ruby>こし
+“…在哪里？”（Where is ...）怎么说？	…はどこですか
+“什么时候？”（When）怎么说？	いつ
+"娱乐活动、入场券，以及长途/航空交通之类的“票”（Ticket）怎么说？<br>比如说电影、演唱会、游乐园、美术馆、飞机之类的场景。<br><img src=""Ana_Airticket01.jpg"">"	チケット
+"公共交通工具之类的“票”（Ticket）怎么说？<br>比如说火车、地铁、公交之类的场景。<br><img src=""paste-1d1c24735ce613d4abf292dbb7c446d6af752672.jpg"">"	<ruby>切符<rt>きっぷ</rt></ruby>
+“几点出发？”（Leave at what time?）怎么说？	<ruby>何<rt>なん</rt>時<rt>じ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ますか
+“在…点”（at ... o'clock）怎么说？	…<ruby>時<rt>じ</rt></ruby>に
+“酒店”（Hotel）怎么说？	ホテル
+“请结账”（Bill, please）怎么说？	<ruby>会<rt>かい</rt>計<rt>けい</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします
+“明天”（tomorrow）怎么说？	<ruby>明日<rt>あした</rt></ruby>
+“今天”（today）怎么说？	<ruby>今日<rt>きょう</rt></ruby>
+“我是（名字）”（I am (name)）怎么说？	<ruby>私<rt>わたし</rt></ruby>は…です
+"“天妇罗” 怎么说？<br><img src=""Tempura_01.jpg"">"	<ruby>天<rt>てん</rt></ruby>ぷら
+"“烤鸡肉串” 怎么说？<br><img src=""Typical_yakitori_001.jpg"">"	<ruby>焼<rt>や</rt>き</ruby><ruby>鳥<rt>とり</rt></ruby>
+“啤酒”（Beer）怎么说？	ビール
+“日本酒 / 清酒”（Sake）怎么说？	<ruby>酒<rt>さけ</rt></ruby>
+“你是做什么工作的？”（What do you do?）怎么说？	ご<ruby>職<rt>しょく</rt>業<rt>ぎょう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか
+“我是（新西兰）人”（I am (a New Zealander)）怎么说？	（ニュージーランド）<ruby>人<rt>じん</rt></ruby>です
+“我来自（新西兰）”（I come from (New Zealand)）怎么说？	（ニュージーランド）から<ruby>来<rt>き</rt></ruby>ました
+“你来自哪里？”（Where do you come from?）怎么说？	どちらからですか
+“你会说（日语）！”（You speak (Japanese)!）怎么说？	<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せますね
+“我是一名（老师）”（I am a (teacher)）怎么说？	<ruby>教<rt>きょう</rt>師<rt>し</rt></ruby>です
+“我是游客”（(I am a) tourist）怎么说？	<ruby>旅<rt>りょ</rt>行<rt>こう</rt>者<rt>しゃ</rt></ruby>です
+“岁（用于表达年龄）”（Years [for telling age]）怎么说？	…<ruby>歳<rt>さい</rt></ruby>です
+“你多大了？”（How old are you?）怎么说？	おいくつですか
+“你叫什么名字？”（What is your name?）怎么说？	お<ruby>名<rt>な</rt>前<rt>まえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか
+“我来这里…个月了”（I have been here ... months）怎么说？	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>ヶ<rt>か</rt>月<rt>げつ</rt></ruby>になります<br><br>P.S.&nbsp;这个小写的“ヶ”确实读“か”。在这个特定的量词语境下，它不是片假名，而是汉字计数单位“箇”或“个”的简写符号。
+“我来这里…周了”（I have been here ... weeks）怎么说？	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>週<rt>しゅう</rt>間<rt>かん</rt></ruby>になります
+“我来这里…天了”（I have been here ... days）怎么说？	ここに<ruby>来<rt>き</rt></ruby>て…<ruby>日<rt>にち</rt></ruby>になります
+“我懂 / 我明白”（I understand）怎么说？	<ruby>分<rt>わ</rt></ruby>かります
+“我不懂 / 我不明白”（I don't understand）怎么说？	<ruby>分<rt>わ</rt></ruby>かりません
+“你明白吗？”（Do you understand?）怎么说？	<ruby>分<rt>わ</rt></ruby>かりますか
+“我不舒服 / 生病了”（I am sick）怎么说？	<ruby>具<rt>ぐ</rt>合<rt>あい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いですが
+“我只会说一点（日语）”（I speak only a little (Japanese)）怎么说？	<ruby>少<rt>すこ</rt></ruby>しだけ<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せます
+“能请你说慢一点吗？”（Please speak slowly）怎么说？	ゆっくり<ruby>話<rt>はな</rt></ruby>してくださいますか
+“能请你再说一遍吗？”（Repeat）怎么说？	もう<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby><ruby>言<rt>い</rt></ruby>ってくださいますか
+“这个用（日语）怎么说？”（What do you call this in (Japanese)?）怎么说？	<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>でこれは<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>いますか
